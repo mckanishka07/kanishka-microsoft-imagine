@@ -1,2 +1,5 @@
-# kanishka-microsoft-imagine
-Week 1 learning activities and programming baseline for Microsoft Imagine Cup, including Python fundamentals, conditional statements, loops, and beginner problem-solving exercises.
+# Screenshots
+
+Place genuine screenshots of your own setup, exercise runs, and GitHub repository here.
+
+Do not use sample screenshots as evidence of completed work.
